@@ -2,10 +2,10 @@
 template = "templates/default.html"
 output = "output"
 
-# [[targets]]
-# type = "production"
-# id = "github-pages"
-# output = "docs"
+[[targets]]
+type = "production"
+id = "github-pages"
+output = "docs"
 
 # [[sources]]
 # input = "resume/**/*.html"
